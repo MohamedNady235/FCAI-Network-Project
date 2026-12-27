@@ -10,7 +10,7 @@ One `192.168.1.0/24` network split into eight VLANs, FLSM subnetting, DHCP from 
 
 | File | What it is |
 |---|---|
-| [`Final Project-Network.pkt`](Final%20Project-Network.pkt) | The Packet Tracer file: the full topology with every device configured. Open it in Cisco Packet Tracer. |
+| [`Final Project-Network.pkt`](Final%20Project-Network.pkt) | The Packet Tracer file: the topology as built in the simulator. Open it in Cisco Packet Tracer. |
 | [`FCAI_Network_Report.pdf`](FCAI_Network_Report.pdf) | The 7-page report: design strategy, hardware, VLAN and addressing plan, DHCP, DNS, EIGRP, inter-VLAN routing, multilayer switching and SSH. |
 | [`computer network project.pdf`](computer%20network%20project.pdf) | The assignment brief the project was built against. |
 | [`Search.pdf`](Search.pdf) | The three points the section asked us to be able to explain: assigning an IP to the multilayer switch, EIGRP, and remote access over SSH. |
@@ -109,7 +109,7 @@ crypto key generate rsa
 
 ## What is not in the report
 
-The report shows representative configuration examples for each technology. It does not export the full running configuration of every device; the `.pkt` file holds the complete configuration that was actually built.
+The report shows representative configuration examples for each technology. It does not export the running configuration of every device; open the `.pkt` file in Packet Tracer to see how each device is set up.
 
 ## Author
 
